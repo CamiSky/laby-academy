@@ -2,10 +2,8 @@ spring:
   application:
     name: laby-academy
 
-  datasource:
-    url: ${DB_URL}
-    username: ${DB_USERNAME}
-    password: ${DB_PASSWORD}
+  profiles:
+    active: local
 
   jpa:
     hibernate:
